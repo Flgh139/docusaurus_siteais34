@@ -1,47 +1,83 @@
 ---
-sidebar_position: 1
+title: 導讀：資訊系統研究的核心理論與脈絡
 ---
 
-# Tutorial Intro
+## 導讀：資訊系統研究的核心理論與脈絡
 
-Let's discover **Docusaurus in less than 5 minutes**.
+歡迎來到 AIS 34 經典論文摘要庫。本系列匯集了資訊系統 (Information Systems, IS) 領域中，奠定理論基礎、開創研究典範的 34 篇關鍵文獻。對於任何希望深入理解 IS 研究發展脈絡的學者、學生或實務工作者而言，這是一個不可或缺的知識寶庫。
 
-## Getting Started
+本導讀旨在為您提供一張清晰的「地圖」，將這 34 篇論文劃分為幾個核心主題，並點出每篇論文最核心的貢獻。您可以透過本導讀，快速掌握 IS 理論的演進軌跡，並根據您的興趣，點擊連結深入閱讀特定的論文摘要。
 
-Get started by **creating a new site**.
+---
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+### 1. 基礎行為理論：理解「人」的決策根源
 
-### What you'll need
+此主題的論文是理解一切使用者行為的理論基石，它們探討了人類的信念、態度、意圖和行為之間的基本關係。
 
-- [Node.js](https://nodejs.org/en/download/) version 20.0 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
+- **[AIS-01: 計畫行為理論 (TPB)](./01-ajzen-1991.md):** 闡述了態度、主觀規範和知覺行為控制如何共同決定人類的行為意圖。
+- **[AIS-23: 期望確認理論 (ECT)](./23-oliver-1980.md):** 提出了「滿意度」源於「期望」與「現實」的差距，並影響後續態度與意圖的經典模型。
 
-## Generate a new site
+---
 
-Generate a new Docusaurus site using the **classic template**.
+### 2. 技術接受與使用：為何人們使用（或不用）科技？
 
-The classic template will automatically be added to your project after you run the command:
+這是 IS 研究最核心的分支，探討使用者面對新科技時的心理與行為反應。從最初的接受，到長期的持續使用，再到習慣的形成。
 
-```bash
-npm init docusaurus@latest my-website classic
-```
+- **[AIS-07: 技術接受模型 (TAM)](./07-davis-1989.md):** 提出了「感知有用性」和「感知易用性」是決定技術接受度的兩個最核心信念。
+- **[AIS-30: 整合性技術接受與使用理論 (UTAUT)](./30-venkatesh-2003.md):** 整合了八大主流理論，提出了包含四個核心因素與四個調節變數的統一模型，解釋力高達70%。
+- **[AIS-03: IS 持續使用模型](./03-bhattacherjee-2001.md):** 將研究焦點從「初次接受」轉向「長期使用」，並引入「期望確認理論(ECT)」來解釋滿意度與持續使用意圖。
+- **[AIS-04: 信念與態度的轉變](./04-bhattacherjee-2004.md):** 透過縱向研究，證明了使用者的信念與態度會隨著使用經驗而動態改變。
+- **[AIS-19: 習慣的力量](./19-limayem-2007.md):** 指出當行為變成「習慣」後，傳統「意圖」模型的預測力會顯著下降。
+- **[AIS-20: 內源性動機](./20-malhotra-2008.md):** 超越內外在動機的二分法，主張使用者內心的「自願」或「糾結」狀態，是影響其技術信念與態度的更深層原因。
 
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
+---
 
-The command also installs all necessary dependencies you need to run Docusaurus.
+### 3. IS 成功與價值：如何衡量一個系統的成敗？
 
-## Start your site
+這個主題的論文試圖回答一個終極問題：什麼是一個「好」的資訊系統？它們提供了衡量 IS 成功與價值的多維度框架。
 
-Run the development server:
+- **[AIS-08: D&M IS 成功模型](./08-delone-2003.md):** 提出了衡量 IS 成功的權威框架，包含系統品質、資訊品質、服務品質、使用、滿意度與淨效益六大維度。
+- **[AIS-10: 終端使用者運算滿意度 (EUCS)](./10-doll-1994.md):** 透過嚴謹的驗證性因素分析，確立了衡量使用者滿意度的五個核心構面（內容、準確性、格式、易用性、及時性）。
+- **[AIS-25: 服務品質差距模型 (SERVQUAL)](./25-parasuraman-1985.md):** 提出了服務品質源於「顧客期望」與「公司內部管理」的五大差距，為 IS 服務品質研究提供了理論源頭。
+- **[AIS-32: 滿意度與接受度的整合](./32-wixom-2005.md):** 成功地將「使用者滿意度」和「技術接受模型」兩大理論進行整合，建立了從系統品質到最終使用的完整因果鏈。
 
-```bash
-cd my-website
-npm run start
-```
+---
 
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
+### 4. 社會與組織脈絡：超越個人層面的影響力
 
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
+技術的使用並非發生在真空中。這個主題的論文將視角從個人拉到組織和社會層面，探討更宏觀的因素如何塑造技術的採用與影響。
 
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+- **[AIS-21: IT 與組織變革的因果結構](./21-markus-1988.md):** 提供了反思 IS 研究背後哲學假設的元理論框架，區分了技術決定論、組織決定論與突現視角。
+- **[AIS-24: CASE 工具與組織變革](./24-orlikowski-1993.md):** 透過個案研究，證明了技術導入的結果（漸進或激進）是由組織的策略意圖與行動所決定的。
+- **[AIS-09: 適應性結構化理論 (AST)](./09-desanctis-1994.md):** 提出了技術的影響並非由技術本身決定，而是由使用者在互動中如何「挪用」技術的結構所決定的。
+- **[AIS-13: 使用者參與 vs. 涉入](./13-hartwick-1994.md):** 澄清了「參與」（行為）和「涉入」（心理狀態）的區別，並指出參與是透過提升涉入來間接影響系統使用。
+- **[AIS-22: 社會資本與智慧資本](./22-nahapiet-1998.md):** 提出了社會資本（結構、關係、認知）是促進組織內知識分享與創新的基礎，為知識管理研究提供了核心理論。
+- **[AIS-05: 知識分享的動機](./05-shih-2004.md):** 探討了經濟、社會心理與組織氣候如何共同影響知識分享意圖，並發現外在獎勵可能產生負面效果。
+- **[AIS-34: 組織公民行為 (OCB) 與 IS 成功](./34-yen-2008.md):** 指出使用者和IT人員的「熱心腸」行為(OCB)，是透過改善合作氣氛與專案管理，來間接促進IS成功的關鍵。
+- **[AIS-33: ERP 的忠誠使用](./33-yen-2015.md):** 採用多層次模型，證明了員工對ERP的忠誠使用，是個人成本效益分析與組織層面情境因素互動的結果。
+- **[AIS-28: 國家文化價值](./28-srite-2006.md):** 證明了個人信奉的文化價值（如不確定性規避）會調節技術接受模型中各因素的影響力。
+- **[AIS-16: 信念的影響來源](./16-lewis-2003.md):** 整合了制度、社會、個人三個層次的因素，來解釋使用者對新技術信念的形成。
+- **[AIS-15: 採用前 vs. 採用後](./15-karahanna-1999.md):** 證明了使用者在採用前和採用後的決策邏輯不同，前者更受社會影響，後者更依賴親身體驗。
+- **[AIS-26: 制度性信任](./26-pavlou-2004.md):** 在充滿不確定性的線上市場，由平台提供的制度性保障（如評價系統、支付託管）是建立信任、促進交易的關鍵。
+- **[AIS-17: 共作者網絡與研究影響力](./17-li-2013.md):** 從社會資本的視角，證明了學者在合作網絡中的「中介中心性」（橋樑角色）是提升其研究影響力的最關鍵因素。
+
+---
+
+### 5. 研究方法論：如何進行嚴謹的 IS 研究？
+
+這個主題的論文為 IS 研究者提供了重要的方法論指導，涵蓋了質性研究、量化研究以及理論建構的規範。
+
+- **[AIS-12: 從個案研究建立理論](./12-eisenhardt-1989.md):** 提供了從個案研究中歸納理論的八步驟清晰路線圖，是理論建構型個案研究的經典指南。
+- **[AIS-06: 紮根理論](./06-corbin-1990.md):** 系統性地闡述了紮根理論的研究程序與評估標準，為質性研究的嚴謹性提供了方法論武器。
+- **[AIS-02: 評估建構效度](./02-bagozzi-1991.md):** 倡導使用驗證性因素分析(CFA)來嚴謹地評估測量工具的信度與效度，成為IS量化研究的黃金標準。
+- **[AIS-27: 共同方法偏誤 (CMV)](./27-podsakoff-2003.md):** 系統性地回顧了共同方法偏誤的來源、影響與補救措施，成為IS問卷調查研究必須回應的權威指導文獻。
+- **[AIS-29: 什麼不是理論](./29-sutton-1995.md):** 透過列舉五種「非理論」的常見形式，幫助研究者避免寫作陷阱，建立真正的理論貢獻。
+
+---
+
+### 6. 新興應用與議題
+
+此類論文將核心理論應用於新興的技術與商業情境，展現了IS研究與時俱進的活力。
+
+- **[AIS-14: 呈現格式與任務複雜度](./14-jiang-2005.md):** 探討了在電子商務中，產品呈現格式（圖片、影片、虛擬體驗）的效果會受到任務複雜度的調節。
+- **[AIS-18: 預測市場](./18-li-2016.md):** 展示了如何利用基於LMSR的預測市場系統，來匯集群眾智慧，以更準確地預測流行病的趨勢。
